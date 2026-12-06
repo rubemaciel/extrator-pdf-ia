@@ -1,5 +1,7 @@
 # Extrator Inteligente de PDFs para Excel (IA 100% Local)
 
+https://github.com/user-attachments/assets/e33961c7-1292-4f43-8346-4a5842bb61f7
+
 Automação que lê notas fiscais, faturas, boletos e orçamentos em PDF em lote, extrai os campos financeiros estruturados usando Inteligência Artificial local e exporta uma planilha Excel (`.xlsx`) pronta para análise.
 
 ## Problema Resolvido
